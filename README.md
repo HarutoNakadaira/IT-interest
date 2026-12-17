@@ -16,7 +16,7 @@
 という事がわかりました。  
 　ITに関して知識もなく未経験、サーバーの運用などをしているわけでもない私にこの問題に対してできることは、現状ありません。しかし、この一連の問題からはエンジニアなどの業種に関わらず、速すぎる世界が変わるスピードとそこから生まれる問題に**迅速に対応できる**技術を持った人間にならなければ、仕事や職業に関わらず生きていく上で淘汰されてしまうという事を教訓として学びました。  
  ## 多様化するAI  
-　昨今は**現在進行形の最盛期**と言っても過言では無いほどAIが進歩、台頭してきています。私が大学に入学した2022年頃はChatGPTの名前すら知らない人が大勢いました。しかしこの数年でChatGPTに限らず**Gemini、Copilot、Claude、Grok、DeepSeek、Kling AI、Suno AI**など多くの人が文章、音楽、映像などの生成、推論、多言語処理など多くの分野でそれぞれに特化した多種多様なAIを使いこなすようになりました。  
+　昨今は**現在進行形の最盛期**と言っても過言では無いほどAIが進歩、台頭してきています。私が大学に入学した2022年頃はChatGPTの名前すら知らない人が大勢いました。しかしこの数年でChatGPTに限らず**Gemini、Copilot、Claude、Imagen、DeepSeek、Veo、Suno**など多くの人が文章、音楽、映像などの生成、推論、多言語処理など多くの分野でそれぞれに特化した多種多様なAIを使いこなすようになりました。  
 　最近ではMuseなどのエージェントAIなども台頭してきており、最早AIに不可能は無いのではないかと思ってしまうほどです。そこで私は急速に進化、成長する様々なAIのうち、どの分野に対して何が最適なのかを独自に調べました。
  
 ```mermaid
@@ -32,7 +32,7 @@ flowchart LR
     Code --> AI_Code["<b>Claude</b> / <b>Copilot</b> / <b>Cursor</b><br>コード生成・デバッグ・エディタ統合"]
     Search --> AI_Search["<b>Gemini</b> / <b>Perplexity</b><br>最新情報検索・長文や動画の要約"]
     Image --> AI_Image["<b>Midjourney</b> / <b>Imagen</b> / <b>DALL-E</b><br>イラスト・写真風・ロゴ作成"]
-    Video --> AI_Video["<b>Sora</b> / <b>Veo</b> / <b>Runway</b><br>テキストや画像からの動画生成"]
+    Video --> AI_Video["<b>Veo</b> / <b>Runway</b><br>テキストや画像からの動画生成"]
     Audio --> AI_Audio["<b>Suno</b> / <b>ElevenLabs</b><br>楽曲制作・自然なナレーション"]
 
     style Start fill:#f5f5f5,stroke:#333,stroke-width:2px
