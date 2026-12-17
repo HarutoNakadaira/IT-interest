@@ -29,7 +29,7 @@ flowchart LR
     Start --> Audio[音楽・音声生成]
 
     Text --> AI_Text["<b>ChatGPT</b> / <b>Claude</b><br>汎用性・自然な日本語・構成力"]
-    Code --> AI_Code["<b>Claude</b> / <b>GitHub Copilot</b> / <b>Cursor</b><br>コード生成・デバッグ・エディタ統合"]
+    Code --> AI_Code["<b>Claude</b> / <b>Copilot</b> / <b>Cursor</b><br>コード生成・デバッグ・エディタ統合"]
     Search --> AI_Search["<b>Gemini</b> / <b>Perplexity</b><br>最新情報検索・長文や動画の要約"]
     Image --> AI_Image["<b>Midjourney</b> / <b>Imagen</b> / <b>DALL-E</b><br>イラスト・写真風・ロゴ作成"]
     Video --> AI_Video["<b>Sora</b> / <b>Veo</b> / <b>Runway</b><br>テキストや画像からの動画生成"]
